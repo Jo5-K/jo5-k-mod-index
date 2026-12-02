@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T08:18:39Z",
+  "generated_at": "2026-12-02T20:36:36Z",
   "categories": [
     "UI",
     "GAMEPLAY",
@@ -36,9 +36,9 @@
         "gen3",
         "jo5-k"
       ],
-      "experimental": true,
+      "experimental": false,
       "description_url": "https://github.com/Jo5-K/2d-battle-menu-jo5-k#readme",
-      "version": "1.0.0-rc.4",
+      "version": "1.0.0",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -52,17 +52,17 @@
       "affects_link": false,
       "update_check": "ok",
       "first_release": "2026-10-30T12:43:41Z",
-      "last_release": "2026-11-04T23:29:43Z",
+      "last_release": "2026-12-02T20:36:21Z",
       "latest": {
-        "version": "1.0.0-rc.4",
-        "tag": "v1.0.0-rc.4",
-        "name": "2D Battle Menu — compatibilidade com 2.5D",
-        "prerelease": true,
-        "published_at": "2026-11-04T23:29:43Z",
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "2D Battle Menu 1.0.0",
+        "prerelease": false,
+        "published_at": "2026-12-02T20:36:21Z",
         "zip": {
-          "name": "battle_menu_2d_jo5k-1.0.0-rc.4.zip",
-          "url": "https://github.com/Jo5-K/2d-battle-menu-jo5-k/releases/download/v1.0.0-rc.4/battle_menu_2d_jo5k-1.0.0-rc.4.zip",
-          "size": 109606104
+          "name": "battle_menu_2d_jo5k-1.0.0.zip",
+          "url": "https://github.com/Jo5-K/2d-battle-menu-jo5-k/releases/download/v1.0.0/battle_menu_2d_jo5k-1.0.0.zip",
+          "size": 109605980
         }
       }
     },
@@ -88,9 +88,9 @@
         "gen3",
         "jo5-k"
       ],
-      "experimental": true,
+      "experimental": false,
       "description_url": "https://github.com/Jo5-K/glass-menu-jo5-k#readme",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -102,17 +102,17 @@
       "affects_link": false,
       "update_check": "ok",
       "first_release": "2026-10-30T12:43:32Z",
-      "last_release": "2026-11-26T04:57:56Z",
+      "last_release": "2026-12-02T20:36:15Z",
       "latest": {
-        "version": "0.1.10",
-        "tag": "v0.1.10",
-        "name": "Glass Menu - Jo5-k 0.1.10",
+        "version": "0.1.11",
+        "tag": "v0.1.11",
+        "name": "Glass Menu 0.1.11",
         "prerelease": false,
-        "published_at": "2026-11-26T04:57:56Z",
+        "published_at": "2026-12-02T20:36:15Z",
         "zip": {
-          "name": "glass_menu_jo5k-0.1.10.zip",
-          "url": "https://github.com/Jo5-K/glass-menu-jo5-k/releases/download/v0.1.10/glass_menu_jo5k-0.1.10.zip",
-          "size": 16736
+          "name": "glass_menu_jo5k-0.1.11.zip",
+          "url": "https://github.com/Jo5-K/glass-menu-jo5-k/releases/download/v0.1.11/glass_menu_jo5k-0.1.11.zip",
+          "size": 16734
         }
       }
     },
@@ -138,7 +138,7 @@
         "gen3",
         "jo5-k"
       ],
-      "experimental": true,
+      "experimental": false,
       "description_url": "https://github.com/Jo5-K/rematch-gen3-Jo5-k#readme",
       "version": "0.1.2",
       "api": 2,
@@ -217,7 +217,7 @@
       "folder": "battle_menu_25d_jo5k",
       "title": "2.5D Battle Menu - Jo5-k",
       "author": "Jo5-K",
-      "summary": "Batalha 2.5D experimental com profundidade e paralaxe. / Experimental 2.5D battle with depth and parallax.",
+      "summary": "Batalha 2.5D com profundidade e paralaxe. / 2.5D battle with depth and parallax.",
       "repo": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k",
       "github": "Jo5-K/2.5D-Battle-Menu-Jo5-k",
       "games": [
@@ -234,9 +234,9 @@
         "gen3",
         "jo5-k"
       ],
-      "experimental": true,
+      "experimental": false,
       "description_url": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k#readme",
-      "version": "0.1.0-beta.2",
+      "version": "0.1.0",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -250,17 +250,17 @@
       "affects_link": false,
       "update_check": "ok",
       "first_release": "2026-11-04T23:31:47Z",
-      "last_release": "2026-11-26T05:21:14Z",
+      "last_release": "2026-12-02T20:36:20Z",
       "latest": {
-        "version": "0.1.0-beta.2",
-        "tag": "v0.1.0-beta.2",
-        "name": "2.5D Battle Menu — Parallax beta 2",
-        "prerelease": true,
-        "published_at": "2026-11-26T05:21:14Z",
+        "version": "0.1.0",
+        "tag": "v0.1.0",
+        "name": "2.5D Battle Menu 0.1.0",
+        "prerelease": false,
+        "published_at": "2026-12-02T20:36:20Z",
         "zip": {
-          "name": "battle_menu_25d_jo5k-0.1.0-beta.2.zip",
-          "url": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k/releases/download/v0.1.0-beta.2/battle_menu_25d_jo5k-0.1.0-beta.2.zip",
-          "size": 109616055
+          "name": "battle_menu_25d_jo5k-0.1.0.zip",
+          "url": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k/releases/download/v0.1.0/battle_menu_25d_jo5k-0.1.0.zip",
+          "size": 109616046
         }
       }
     },
@@ -286,7 +286,7 @@
         "gen3",
         "jo5-k"
       ],
-      "experimental": true,
+      "experimental": false,
       "description_url": "https://github.com/Jo5-K/Qol-Jo5-k#readme",
       "version": "0.1.0",
       "api": 3,
