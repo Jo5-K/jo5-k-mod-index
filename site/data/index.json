@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T20:36:36Z",
+  "generated_at": "2026-12-02T20:43:45Z",
   "categories": [
     "UI",
     "GAMEPLAY",
@@ -90,7 +90,7 @@
       ],
       "experimental": false,
       "description_url": "https://github.com/Jo5-K/glass-menu-jo5-k#readme",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -102,17 +102,17 @@
       "affects_link": false,
       "update_check": "ok",
       "first_release": "2026-10-30T12:43:32Z",
-      "last_release": "2026-12-02T20:36:15Z",
+      "last_release": "2026-12-02T20:43:18Z",
       "latest": {
-        "version": "0.1.11",
-        "tag": "v0.1.11",
-        "name": "Glass Menu 0.1.11",
+        "version": "0.1.12",
+        "tag": "v0.1.12",
+        "name": "Glass Menu 0.1.12",
         "prerelease": false,
-        "published_at": "2026-12-02T20:36:15Z",
+        "published_at": "2026-12-02T20:43:18Z",
         "zip": {
-          "name": "glass_menu_jo5k-0.1.11.zip",
-          "url": "https://github.com/Jo5-K/glass-menu-jo5-k/releases/download/v0.1.11/glass_menu_jo5k-0.1.11.zip",
-          "size": 16734
+          "name": "glass_menu_jo5k-0.1.12.zip",
+          "url": "https://github.com/Jo5-K/glass-menu-jo5-k/releases/download/v0.1.12/glass_menu_jo5k-0.1.12.zip",
+          "size": 16434
         }
       }
     },
@@ -288,7 +288,7 @@
       ],
       "experimental": false,
       "description_url": "https://github.com/Jo5-K/Qol-Jo5-k#readme",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -300,17 +300,17 @@
       "affects_link": true,
       "update_check": "ok",
       "first_release": "2026-11-04T23:16:35Z",
-      "last_release": "2026-11-26T04:52:09Z",
+      "last_release": "2026-12-02T20:43:12Z",
       "latest": {
-        "version": "0.1.0",
-        "tag": "v0.1.0",
-        "name": "QoL - Jo5-k 0.1.0",
+        "version": "0.1.1",
+        "tag": "v0.1.1",
+        "name": "QoL 0.1.1",
         "prerelease": false,
-        "published_at": "2026-11-26T04:52:09Z",
+        "published_at": "2026-12-02T20:43:12Z",
         "zip": {
-          "name": "qol_jo5k-0.1.0.zip",
-          "url": "https://github.com/Jo5-K/Qol-Jo5-k/releases/download/v0.1.0/qol_jo5k-0.1.0.zip",
-          "size": 11597
+          "name": "qol_jo5k-0.1.1.zip",
+          "url": "https://github.com/Jo5-K/Qol-Jo5-k/releases/download/v0.1.1/qol_jo5k-0.1.1.zip",
+          "size": 11841
         }
       }
     }
