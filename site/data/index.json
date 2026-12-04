@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T06:06:49Z",
+  "generated_at": "2026-12-04T06:09:08Z",
   "categories": [
     "UI",
     "GAMEPLAY",
@@ -38,7 +38,7 @@
       ],
       "experimental": false,
       "description_url": "https://github.com/Jo5-K/2d-battle-menu-jo5-k#readme",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -52,17 +52,17 @@
       "affects_link": false,
       "update_check": "ok",
       "first_release": "2026-10-30T12:43:41Z",
-      "last_release": "2026-12-02T20:36:21Z",
+      "last_release": "2026-12-04T06:08:52Z",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
-        "name": "2D Battle Menu 1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "2D Battle Menu 1.0.1",
         "prerelease": false,
-        "published_at": "2026-12-02T20:36:21Z",
+        "published_at": "2026-12-04T06:08:52Z",
         "zip": {
-          "name": "battle_menu_2d_jo5k-1.0.0.zip",
-          "url": "https://github.com/Jo5-K/2d-battle-menu-jo5-k/releases/download/v1.0.0/battle_menu_2d_jo5k-1.0.0.zip",
-          "size": 109605980
+          "name": "battle_menu_2d_jo5k-1.0.1.zip",
+          "url": "https://github.com/Jo5-K/2d-battle-menu-jo5-k/releases/download/v1.0.1/battle_menu_2d_jo5k-1.0.1.zip",
+          "size": 116936492
         }
       }
     },
@@ -236,7 +236,7 @@
       ],
       "experimental": false,
       "description_url": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k#readme",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -250,17 +250,17 @@
       "affects_link": false,
       "update_check": "ok",
       "first_release": "2026-11-04T23:31:47Z",
-      "last_release": "2026-12-02T20:36:20Z",
+      "last_release": "2026-12-04T06:08:52Z",
       "latest": {
-        "version": "0.1.0",
-        "tag": "v0.1.0",
-        "name": "2.5D Battle Menu 0.1.0",
+        "version": "0.1.1",
+        "tag": "v0.1.1",
+        "name": "2.5D Battle Menu 0.1.1",
         "prerelease": false,
-        "published_at": "2026-12-02T20:36:20Z",
+        "published_at": "2026-12-04T06:08:52Z",
         "zip": {
-          "name": "battle_menu_25d_jo5k-0.1.0.zip",
-          "url": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k/releases/download/v0.1.0/battle_menu_25d_jo5k-0.1.0.zip",
-          "size": 109616046
+          "name": "battle_menu_25d_jo5k-0.1.1.zip",
+          "url": "https://github.com/Jo5-K/2.5D-Battle-Menu-Jo5-k/releases/download/v0.1.1/battle_menu_25d_jo5k-0.1.1.zip",
+          "size": 116947918
         }
       }
     },
