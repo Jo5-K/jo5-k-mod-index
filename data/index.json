@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:16:34Z",
+  "generated_at": "2026-12-04T06:06:49Z",
   "categories": [
     "UI",
     "GAMEPLAY",
@@ -288,7 +288,7 @@
       ],
       "experimental": false,
       "description_url": "https://github.com/Jo5-K/Qol-Jo5-k#readme",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "api": 3,
       "game_version": ">=0.3.97",
       "profile": "overhaul",
@@ -300,17 +300,17 @@
       "affects_link": true,
       "update_check": "ok",
       "first_release": "2026-11-04T23:16:35Z",
-      "last_release": "2026-12-02T21:16:06Z",
+      "last_release": "2026-12-04T06:06:33Z",
       "latest": {
-        "version": "0.1.2",
-        "tag": "v0.1.2",
-        "name": "QoL 0.1.2",
+        "version": "0.1.3",
+        "tag": "v0.1.3",
+        "name": "QoL 0.1.3",
         "prerelease": false,
-        "published_at": "2026-12-02T21:16:06Z",
+        "published_at": "2026-12-04T06:06:33Z",
         "zip": {
-          "name": "qol_jo5k-0.1.2.zip",
-          "url": "https://github.com/Jo5-K/Qol-Jo5-k/releases/download/v0.1.2/qol_jo5k-0.1.2.zip",
-          "size": 12105
+          "name": "qol_jo5k-0.1.3.zip",
+          "url": "https://github.com/Jo5-K/Qol-Jo5-k/releases/download/v0.1.3/qol_jo5k-0.1.3.zip",
+          "size": 11621
         }
       }
     }
